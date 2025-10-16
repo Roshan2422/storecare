@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Super Admin Dashboard";
+}
+
+<div class="container mt-5">
+    <h2>Welcome, @ViewBag.Name (@ViewBag.Role)</h2>
+    <hr />
+    <div class="row text-center">
+        <div class="col-md-4">
+            <div class="card p-3 shadow-sm">
+                <h4>Total Stores</h4>
+                <h2>@ViewBag.TotalStores</h2>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3 shadow-sm">
+                <h4>Total Products</h4>
+                <h2>@ViewBag.TotalProducts</h2>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3 shadow-sm">
+                <h4>Total Store Admins</h4>
+                <h2>@ViewBag.TotalAdmins</h2>
+            </div>
+        </div>
+    </div>
+    <a href="/Home/Logout" class="btn btn-danger mt-4">Logout</a>
+</div>

@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Store Admin Dashboard";
+}
+
+<div class="container mt-5">
+    <h2>Welcome, @ViewBag.Name (@ViewBag.Role)</h2>
+    <hr />
+    <div class="row text-center">
+        <div class="col-md-6">
+            <div class="card p-3 shadow-sm">
+                <h4>My Active Products</h4>
+                <h2>@ViewBag.MyProducts</h2>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card p-3 shadow-sm">
+                <h4>My Active Categories</h4>
+                <h2>@ViewBag.MyCategories</h2>
+            </div>
+        </div>
+    </div>
+    <a href="/Home/Logout" class="btn btn-danger mt-4">Logout</a>
+</div>
